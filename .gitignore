@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.local
+
+# Test & Playwright artifacts
+test-results/
+playwright-report/
+screenshots/
+
+# Environment
+.env
+
+# Logs
+*.log
+npm-debug.log*
